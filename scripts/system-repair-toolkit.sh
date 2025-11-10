@@ -1,4 +1,12 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
+# ============================================================
+# System Repair Toolkit · SafeFix
+# Copyright (C) 2025
+# Author : 何萌新 | https://www.blogcloud.cn
+# License: Apache License 2.0
+# Repo: https://github.com/zunfox/yun-tools/
+# ============================================================
+
 set -euo pipefail
 
 DEFAULT_NAMESERVERS=("223.5.5.5" "114.114.114.114" "8.8.8.8")

@@ -1,8 +1,10 @@
 #!/bin/bash
 # ============================================================
 # 🧩 CentOS 8 升级到 Stream 8 自愈一键迁移系统 v10.7 · SafeBootstrap
+# Copyright (C) 2025
 # 作者：萌昕 | https://www.blogcloud.cn
 # 项目链接：https://github.com/zunfox/yun-tools
+# Repo: https://github.com/zunfox/yun-tools/
 # ============================================================
 
 set -e

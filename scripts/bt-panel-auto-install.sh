@@ -4,6 +4,7 @@
 # Copyright (C) 2025
 # Author : 萌新 | https://www.blogcloud.cn
 # License: Apache License 2.0
+# Repo: https://github.com/zunfox/yun-tools/
 # ============================================================
 
 set -euo pipefail
